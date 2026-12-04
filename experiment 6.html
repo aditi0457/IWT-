@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Registration Form</title>
+</head>
+<body bgcolor="#EAF2F8">
+
+<center>
+    <h1>COLLEGE STUDENT REGISTRATION PORTAL</h1>
+    <h3>Academic Session 2026-27</h3>
+    <p>Welcome to our college admission and registration portal</p>
+    <p>Please complete the form carefully and provide all the required information.</p>
+</center>
+<hr>
+
+<form>
+    <fieldset>
+        <legend><b>1. Personal Information</b></legend>
+
+        Student Name:
+        <input type="text" name="name" placeholder="Enter full name" required>
+        &nbsp;&nbsp;
+        Father's Name:
+        <input type="text" name="father" placeholder="Father's name">
+        <br><br>
+
+        Mother's Name:
+        <input type="text" name="mother" placeholder="Mother's name">
+        &nbsp;&nbsp;
+        Date of Birth:
+        <input type="date" name="dob">
+        <br><br>
+
+        Email Address:
+        <input type="email" name="email" placeholder="Enter email">
+        &nbsp;&nbsp;
+        Password:
+        <input type="password" name="password" placeholder="Create password">
+        <br><br>
+
+        Mobile Number:
+        <input type="tel" name="mobile" placeholder="Enter mobile number">
+        &nbsp;&nbsp;
+        Gender:
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><b>2. Academic Information</b></legend>
+
+        Registration Number:
+        <input type="text" name="regno">
+        &nbsp;&nbsp;
+        Previous School:
+        <input type="text" name="school">
+        <br><br>
+
+        Select Course:
+        <select name="course">
+            <option>Select Course</option>
+            <option>B.Tech CSE</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>B.Com</option>
+            <option>BA</option>
+        </select>
+        &nbsp;&nbsp;
+
+        Select Year:
+        <select name="year">
+            <option>First Year</option>
+            <option>Second Year</option>
+            <option>Third Year</option>
+            <option>Fourth Year</option>
+        </select>
+        <br><br>
+
+        Mode of Study:
+        <input type="radio" name="mode" value="Regular"> Regular
+        <input type="radio" name="mode" value="Distance"> Distance
+        <br><br>
+
+        Interested Activities:
+        <input type="checkbox" name="interest" value="Sports"> Sports
+        <input type="checkbox" name="interest" value="Music"> Music
+        <input type="checkbox" name="interest" value="Dance"> Dance
+        <input type="checkbox" name="interest" value="Coding"> Coding
+        <input type="checkbox" name="interest" value="Art"> Art
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><b>3. Address Information</b></legend>
+
+        House/Street Address:
+        <br>
+        <textarea name="address" rows="3" cols="65"
+        placeholder="Enter your complete address"></textarea>
+        <br><br>
+
+        City:
+        <input type="text" name="city">
+        &nbsp;&nbsp;
+        State:
+        <input type="text" name="state">
+        &nbsp;&nbsp;
+        PIN Code:
+        <input type="text" name="pin">
+        <br><br>
+
+        Country:
+        <select name="country">
+            <option>India</option>
+            <option>Nepal</option>
+            <option>Other</option>
+        </select>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><b>4. Additional Information</b></legend>
+
+        Why do you want to join our college?
+        <br>
+        <textarea name="reason" rows="3" cols="65"
+        placeholder="Write a few lines about your interest"></textarea>
+        <br><br>
+
+        How did you hear about our college?
+        <select name="source">
+            <option>Select an option</option>
+            <option>Internet</option>
+            <option>Friends</option>
+            <option>Newspaper</option>
+            <option>Social Media</option>
+        </select>
+        <br><br>
+
+        Upload Documents:
+        <input type="file" name="document">
+    </fieldset>
+
+    <br>
+
+    <center>
+        <input type="checkbox" required>
+        I hereby declare that all the information provided is correct.
+        <br><br>
+
+        <button type="submit">SUBMIT REGISTRATION</button>
+        &nbsp;&nbsp;
+        <button type="reset">CLEAR FORM</button>
+    </center>
+</form>
+
+<hr>
+
+<center>
+    <h3>Thank You for Registering!</h3>
+    <p>For admission queries, contact: admission@college.edu</p>
+    <p>© 2026 College Student Registration Portal. All Rights Reserved.</p>
+</center>
+
+</body>
+</html>
