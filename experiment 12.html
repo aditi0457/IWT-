@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Student Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="student.css">
+
+    <!-- INTERNAL CSS -->
+    <style>
+        body {
+            background-color: #f4f6fc;
+            font-family: Arial, sans-serif;
+            color: #30364d;
+            margin: 0;
+        }
+
+        h2 {
+            color: #253b80;
+            font-size: 25px;
+            text-align: center;
+        }
+
+        .section {
+            background: white;
+            margin: 25px auto;
+            padding: 25px;
+            width: 85%;
+            border-radius: 12px;
+        }
+
+        #student-name {
+            color: white;
+            font-size: 35px;
+        }
+
+        p {
+            line-height: 1.7;
+        }
+
+        input[type="email"] {
+            border: 2px solid #536dfe;
+        }
+
+        .tag {
+            color: #536dfe;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <h1>MY PERSONAL PORTFOLIO</h1>
+        <p>Welcome to my Student Profile</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <img src="https://placehold.co/160x160/e5eaff/253b80?text=Student"
+                 alt="Student profile placeholder">
+
+            <h1 id="student-name">Aditi Sharma</h1>
+            <h3>B.Tech Computer Science Engineering</h3>
+            <p>Creative Learner | Future Software Developer</p>
+            <a href="#about" class="profile-button">Explore My Profile</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <h2>ABOUT ME</h2>
+        <p>
+            Hello! I am a computer science student passionate about
+            technology, creativity and continuous learning. I enjoy
+            exploring new programming languages, developing websites
+            and improving my problem-solving abilities.
+        </p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>My Course</h3>
+                <p>B.Tech CSE</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Academic Year</h3>
+                <p>First Year</p>
+            </div>
+
+            <div class="info-card">
+                <h3>My Interest</h3>
+                <p>Web Development</p>
+            </div>
+
+            <div class="info-card">
+                <h3>My Goal</h3>
+                <p>Software Developer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+        <h2>EDUCATION</h2>
+
+        <div class="education-card">
+            <h3>Class 10th</h3>
+            <p class="tag">ABC Public School</p>
+            <p>Completed Secondary Education - 2023</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Class 12th</h3>
+            <p class="tag">ABC Public School</p>
+            <p>Completed Senior Secondary Education - 2025</p>
+        </div>
+
+        <div class="education-card">
+            <h3>B.Tech Computer Science</h3>
+            <p class="tag">ABC University</p>
+            <p>Currently Pursuing - 2026</p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+        <h2>MY TECHNICAL SKILLS</h2>
+
+        <div class="skill-grid">
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Webpage Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Webpage Designing</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>C Programming</h3>
+                <p>Logic Building</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Communication</h3>
+                <p>Teamwork and Presentation</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section" id="achievements">
+        <h2>ACHIEVEMENTS & HOBBIES</h2>
+
+        <div class="achievement">
+            <h3>🏆 Academic Activities</h3>
+            <p>Participating in educational and technical activities.</p>
+        </div>
+
+        <div class="achievement">
+            <h3>💡 Learning Projects</h3>
+            <p>Creating basic websites and programming projects.</p>
+        </div>
+
+        <div class="achievement">
+            <h3>🎨 Personal Interests</h3>
+            <p>Reading, music, travelling and creative activities.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="section" id="contact">
+        <h2>CONTACT ME</h2>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Message</label>
+            <textarea rows="4" placeholder="Write your message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <h3>MY STUDENT PORTFOLIO</h3>
+        <p>Learning Today | Leading Tomorrow</p>
+        <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
